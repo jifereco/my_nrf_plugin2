@@ -1,0 +1,26 @@
+group 'com.example.my_nrf_plugin2'
+version '1.0.0'
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+
+android {
+    namespace "com.example.my_nrf_plugin"
+    compileSdkVersion 34
+
+    defaultConfig {
+        minSdkVersion 21
+    }
+}
+
+dependencies {
+    implementation "no.nordicsemi.android:mcumgr-ble:2.7.4"
+
+}
